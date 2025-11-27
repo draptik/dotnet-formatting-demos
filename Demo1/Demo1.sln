@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoLib", "DemoLib\DemoLib.csproj", "{D5A85098-CE94-4CD0-86CA-22EA56190D61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoLib.Tests", "DemoLib.Tests\DemoLib.Tests.csproj", "{3F4199D9-4361-464E-B086-82A834DC1D71}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionFolder", "SolutionFolder", "{E3901F3E-09DA-482C-8DDE-9F6DE324C8A0}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5A85098-CE94-4CD0-86CA-22EA56190D61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5A85098-CE94-4CD0-86CA-22EA56190D61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5A85098-CE94-4CD0-86CA-22EA56190D61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5A85098-CE94-4CD0-86CA-22EA56190D61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F4199D9-4361-464E-B086-82A834DC1D71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4199D9-4361-464E-B086-82A834DC1D71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4199D9-4361-464E-B086-82A834DC1D71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4199D9-4361-464E-B086-82A834DC1D71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
